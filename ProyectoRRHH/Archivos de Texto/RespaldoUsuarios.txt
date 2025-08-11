@@ -1,0 +1,10 @@
+1003|Luis Gomez|luisito.g24|luis@//|37575625|luis@gmailcom|Administrador
+1004|Maria Perez|maria.p88|maria@//|38562741|maria.perez@email.com|Reclutador
+1005|Carlos Hernandez|carlos.hz|carlos@//|39571234|carlos.hernandez@email.com|Operador
+1006|Ana Lopez|ana.lpz12|ana@//|41576234|ana.lopez@email.com|Administrador
+1007|Pedro Martinez|pedro.mart25|pedro@//|42587923|pedro.martinez@email.com|Reclutador
+1008|Sofia Rodriguez|sofia.rdz|sofia@//|43581234|sofia.rodriguez@email.com|Operador
+1009|Jorge Jimenez|jorge.jmz|jorge@//|44576231|jorge.jimenez@email.com|Administrador
+1010|Laura Torres|laura.torr31|laura@//|45562314|laura.torres@email.com|Reclutador
+1011|Ricardo Sanchez|ricardo.s44|ricardo@//|46579832|ricardo.sanchez@email.com|Operador
+1012|Lucia Fernandez|lucia.fndz23|lucia@//|47562431|lucia.fernandez@email.com|Administrador

@@ -1,0 +1,22 @@
+1000|111222333|Carlos|Martínez|Calle 3|11223344|carlos.martinez@email.com|12345|98765|87654321|Soltero|10/10/1992|1/02/2021|Universitario|Ingeniero Industrial|Producción|Gerente|45000.00|44|1/10/2024
+1001|222333444|María|López|Villas del Milagro|22334455|maria.lopez@email.com|54321|56789|12345678|Casado|15/08/1987|20/04/2018|Magister|Psicologia Industrial|Recursos Humanos|Asistente|2999.00|66|20/10/2024
+1002|333444555|Luis|Gómez|Calle 5|33445566|luis.gomez@email.com|12345|98765|87654321|Casado|20/07/1990|10/05/2017|Diversificado|Técnico en Ventas|Ventas|Jefe de ventas|35000.00|81|10/11/2024
+1003|444555666|Sofía|Ramírez|Mixco|44556677|sofia.ramirez@email.com|54321|56789|12345678|Casado|5/06/1993|30/09/2020|Universitario|Maestra|Recursos Humanos|Analista|32000.00|48|30/09/2024
+1004|555666777|David|Hernández|Calle 7|55667788|david.hernandez@email.com|12345|98765|87654321|Casado|12/12/1988|15/11/2019|Básico|Operador de Producción|Producción|Operador|21000.00|0|15/11/2019
+1006|777888999|Miguel|Sánchez|Mixco|77889900|miguel.sanchez@email.com|12345|98765|87654321|Soltero|30/03/1989|18/03/2021|Universitario|Economía|Contabilidad|Jefe de contadores|35000.00|17|18/10/2024
+1007|888999111|Patricia|Vargas|Calle 10|88990011|patricia.vargas@email.com|54321|56789|12345678|Casado|12/04/1991|23/12/2020|Doctorado|Finanzas|Ventas|Directora|55000.00|41|23/10/2024
+1009|111222333|Andrea|Castillo|Calle 12|10111234|andrea.castillo@email.com|54321|56789|12345678|Casado|5/05/1992|9/09/2021|Magister|Administración de Empresas|Producción|Gerente|48000.00|0|9/09/2021
+1010|222333444|Ricardo|Mendoza|Calle 13|21222334|ricardo.mendoza@email.com|12345|98765|87654321|Soltero|14/09/1990|7/06/2020|Universitario|Ingeniería Mecánica|Recursos Humanos|Jefe de Planta|40000.00|0|7/06/2020
+1011|333444555|Lucía|Ortega|Calle 14|32333445|lucia.ortega@email.com|54321|56789|12345678|Casado|17/08/1988|14/05/2019|Primario|Auxiliar Contable|Contabilidad|Auxiliar|23000.00|0|14/05/2019
+1014|666777888|Pedro|Ruiz|Calle 17|65666778|pedro.ruiz@email.com|12345|98765|87654321|Soltero|9/07/1993|29/08/2020|Básico|Operario|Producción|Operario|19000.00|50|29/10/2024
+1017|4545789540101|Delia Margarita|Jimenez Sosa|Bethania|45201514|prueba@gmail.com|4545789540101|4512050P|20201515|Soltero|3/10/1997|11/08/2015|Universitario|Enfermera|Recursos Humanos|Asistente|7500.00|88|11/11/2024
+1018|2323720200101|Diana Beatriz|Rodas Morales|San miguel petapa|42664629|dbrodasmo@gmail.com|232372000101|77308417|37575625|Casado|24/11/1993|1/03/2024|Universitario|Ingeniera Química|Recursos Humanos|Jefa de ASC|60000.00|7|1/10/2024
+1019|789456|Marlon Yovany|Zetino Barrios|Chinautla|37575625|mzetino980@gmail.com|789456|94766452|456789456|Soltero|17/06/1998|1/10/2024|Diversificado|Perito en electronica|Recursos Humanos|Asistente|15000.00|0|1/10/2024
+1020|741258963|Prueba|Accion|Guatemala|4564568|prubea|4567891234566|555555|456789123456|Soltero|7/10/2000|3/10/2024|Doctorado|Ingeniero|Recursos Humanos|Limpieza|7000.00|0|3/10/2024
+1021|3432832552215|Marlon Yovanyy|Zetino Barrios|Chinautla|37575625|marlon.zetino980@gmail.com|3432832552215|94766452|24849840|Soltero|17/06/1998|1/10/2024|Diversificado|Perito en Electrónica|Ventas|Vendedor en línea|8500.00|0|1/10/2024
+1022|2525241081514|Nelson Alejando|Gomez Perez|Zona 12|45561221|ngomez@gmail.com|2525241081514|4578546H|45451200|Casado|19/04/1997|10/10/2024|Diversificado|Bachiller Industrial|Producción|Operador de Producción|8750.00|0|10/10/2024
+1023|123456789|Juan Ignacio|Morales Lopez|Guatemala|45784512|jueni@gmail.com|123456789|4578985L|45120323|Casado|10/10/2000|10/10/2024|Básico|Tercero básico|Recursos Humanos|Limpieza|4500.00|0|10/10/2024
+1024|987654321|Marco Tulio|Martinez Mejia|Zona 2|45123698|mar@gmail.com|4567895454|4578986P|45789654|Soltero|14/06/1995|10/10/2024|Universitario|Bachiller en mercadotecnia|Ventas|Asistente de ventas|6000.00|0|10/10/2024
+1025|3456891000101|Angel Martin|Grijalva Lopez|Villa Nueva|45211236|amartin@gmail.com|3456891000101|9745845P|21025210|Casado|11/10/1990|13/07/2024|Universitario|Ingeniero Industrial|Contabilidad|Gestor de nóminas|15200.00|0|13/07/2024
+1026|4521101251515|Douglas|Perez|El Naranjo|34547856|douglas@gmail.com|45211012511515|4578459P|25454832|Casado|15/10/1999|13/10/2024|Universitario|Bachiller en compu|Contabilidad|Contador|15600.00|0|13/10/2024
+1027|4545121004578|Allan|Ucelo|El naranjo x|45782036|allan@miumg.com|4545121004578|7896542L|21054789|Soltero|14/06/1990|13/10/2024|Universitario|Ingenieria en sistemas|Ventas|Director|18000.00|0|13/10/2024

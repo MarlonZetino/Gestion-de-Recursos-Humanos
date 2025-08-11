@@ -1,0 +1,58 @@
+101|1001|Juan Aguilar|Actualización|Actualización de información del empleado|1/09/2024
+102|1002|María Pérez|Creación|Creación de nuevo empleado|5/09/2024
+103|1003|Luis Gómez|Actualización|Actualización de contrato|10/09/2024
+104|1004|Ana López|Eliminación|Eliminación de empleado|12/09/2024
+105|1005|Carlos Ruiz|Actualización|Cambio de puesto|15/09/2024
+106|1006|Sofía Torres|Creación|Registro de empleado|20/09/2024
+107|1007|Javier Morales|Actualización|Actualización de datos personales|22/09/2024
+108|1008|Patricia Salazar|Creación|Incorporación de nuevo empleado|25/09/2024
+109|1009|Fernando Martínez|Actualización|Actualización de salario|30/09/2024
+110|1010|Elena Jiménez|Eliminación|Terminación de contrato|1/10/2024
+111|1011|Ricardo Hernández|Actualización|Modificación de horario|5/10/2024
+112|1012|Laura Sánchez|Creación|Nueva contratación|7/10/2024
+113|1013|Mario Castillo|Actualización|Revisión de desempeño|10/10/2024
+114|1014|Isabel Romero|Actualización|Cambio de departamento|12/10/2024
+115|1015|Raúl Pineda|Eliminación|Baja de empleado|15/10/2024
+116|1016|Clara Martínez|Actualización|Actualización de datos de contacto|18/10/2024
+117|1017|José Ramírez|Creación|Registro de nuevo empleado|20/10/2024
+118|1018|Gabriela Castro|Actualización|Evaluación de rendimiento|22/10/2024
+119|1019|Andrés Moreno|Actualización|Reasignación de funciones|25/10/2024
+120|1020|Verónica Vargas|Eliminación|Baja voluntaria|30/10/2024
+121|1020|Prueba Accion|Contratación|Se contrato al empleado: Prueba Accion|7/10/2024
+122|1019|Marlon Yovany Zetino Barrios|Nuevo usuario|Se ha creado un usuario para el empleado  Marlon Yovany Zetino Barrios|7/10/2024
+123|1013|Gabriela Fernández|Actualización|Actualizacion de información para Gabriela Fernández|7/10/2024
+124|1001|María López|Actualización|Actualizacion de información para María López|7/10/2024
+125|1001|María López|Actualización|Actualizacion de información para María López|7/10/2024
+126|1005|Laura Morales|Actualización|Actualizacion de información para Laura Morales|7/10/2024
+127|1010|Ricardo Mendoza|Actualización|Actualizacion de información para Ricardo Mendoza|7/10/2024
+128|1006|Miguel Sánchez|Ascenso|Actualizacion de información para Miguel Sánchez|7/10/2024
+129|1002|Luis Gómez|Vacaciones|Vacaciones asignadas al empleado Luis Gómez|9/10/2024
+130|1001|María López|Licencia|Licencia con motivo de Maternidad para María López|9/10/2024
+131|1012|Juan Navarro|Vacaciones|Vacaciones asignadas al empleado Juan Navarro|9/10/2024
+132|1017|Delia Margarita Jimenez Sosa|Licencia|Licencia con motivo de Matrimonio para Delia Margarita Jimenez Sosa|9/10/2024
+133|1021|Marlon Yovany Zetino Barrios|Contratación|Se contrato al empleado Marlon Yovany Zetino Barrios para el departamento de Ventas|10/10/2024
+134|1022|Nelson Alejando Gomez Perez|Contratación|Se contrato al empleado Nelson Alejando Gomez Perez para el departamento de Producción|10/10/2024
+135|1023|Juan Ignacio Morales Lopez|Contratación|Se contrato al empleado Juan Ignacio Morales Lopez para el departamento de Recursos Humanos|10/10/2024
+136|1024|Marco Tulio Martinez Mejia|Contratación|Se contrato al empleado Marco Tulio Martinez Mejia para el departamento de Ventas|10/10/2024
+137|1002|Luis Gómez|Ascenso|Actualizacion de información para Luis Gómez|12/10/2024
+138|1012|Juan Navarro|Baja de empleado|Baja con motivo de Jubilación para Juan Navarro|12/10/2024
+139|1013|Gabriela Fernández|Vacaciones|Vacaciones asignadas al empleado Gabriela Fernández|12/10/2024
+140|1002|Luis Gómez|Actualizar informacion personal|Actualizacion de información para Luis Gómez|13/10/2024
+141|1006|Miguel Sánchez|Actualizar informacion personal|Actualizacion de información para Miguel Sánchez|13/10/2024
+142|1025|Angel Martin Grijalva Lopez|Contratación|Se contrato al empleado Angel Martin Grijalva Lopez para el departamento de Contabilidad|13/10/2024
+143|1026|Douglas Perez|Contratación|Se contrato al empleado Douglas Perez para el departamento de Contabilidad|13/10/2024
+144|1006|Miguel Sánchez|Vacaciones|Vacaciones asignadas al empleado Miguel Sánchez|13/10/2024
+145|1005|Laura Morales|Baja de empleado|Baja con motivo de Jubilación para Laura Morales|13/10/2024
+146|1027|Allan Ucelo|Contratación|Se contrato al empleado Allan Ucelo para el departamento de Recursos Humanos|13/10/2024
+147|1027|Allan Ucelo|Actualizar informacion personal|Actualizacion de información para Allan Ucelo|13/10/2024
+148|1013|Gabriela Fernández|Baja de empleado|Baja con motivo de Renuncia para Gabriela Fernández|13/10/2024
+149|1027|Allan Ucelo|Licencia|Licencia con motivo de Suspensión médica para Allan Ucelo|13/10/2024
+150|1006|Miguel Sánchez|Vacaciones|Vacaciones asignadas al empleado Miguel Sánchez|13/10/2024
+151|1027|Allan Ucelo|Transferencia|Actualizacion de información para Allan Ucelo|13/10/2024
+152|1000|Carlos Martínez|Ascenso|Actualizacion de información para Carlos Martínez|13/10/2024
+153|1023|Juan Ignacio Morales Lopez|Nuevo usuario|Se ha creado un usuario para el empleado  Juan Ignacio Morales Lopez|13/10/2024
+154|1023|Juan Ignacio Morales Lopez|Actualización usuario|Información de usuario actualizada para Juan Ignacio Morales Lopez|13/10/2024
+155|1|Herlinda Emperatriz Barrios Hernandez|Contratación|Se contrato al empleado Herlinda Emperatriz Barrios Hernandez para el departamento de Producción|17/10/2024
+156|2|Nelson Alejandro Gomez Pérez|Contratación|Se contrato al empleado Nelson Alejandro Gomez Pérez para el departamento de Ventas|17/10/2024
+157|3|Marlon Yovany Zetino Barrios|Contratación|Se contrato al empleado Marlon Yovany Zetino Barrios para el departamento de Producción|30/10/2024
+158|4|Abner Azael Gonzales Barrios|Contratación|Se contrato al empleado Abner Azael Gonzales Barrios para el departamento de Recursos Humanos|30/10/2024

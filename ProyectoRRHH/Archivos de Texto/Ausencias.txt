@@ -1,0 +1,6 @@
+1012|Juan Navarro|Ventas|5/10/2024|9/10/2024|Vacaciones
+1017|Delia Margarita Jimenez Sosa|Recursos Humanos|12/10/2024|19/10/2024|Matrimonio
+1013|Gabriela Fernández|Producción|4/10/2024|12/10/2024|Vacaciones
+1006|Miguel Sánchez|Contabilidad|10/10/2024|24/10/2024|Vacaciones
+1027|Allan Ucelo|Recursos Humanos|3/10/2024|4/10/2024|Suspensión médica
+1006|Miguel Sánchez|Contabilidad|11/10/2024|31/10/2024|Vacaciones

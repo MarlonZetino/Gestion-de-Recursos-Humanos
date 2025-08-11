@@ -1,0 +1,8 @@
+1|1013|Movimiento de personal|El empleado Gabriela ha sido reasignado al área de Producción con el puesto de Operadora.|7/10/2024
+2|1001|Movimiento de personal|El empleado María ha sido reasignado al área de Recursos Humanos con el puesto de Asistente.|7/10/2024
+3|1005|Ascenso|El empleado Laura ha sido reasignado al área de Ventas con el puesto de Asistente.|7/10/2024
+4|1010|Transferencia|El empleado Ricardo ha sido reasignado al área de Recursos Humanos con el puesto de Jefe de Planta.|7/10/2024
+5|1006|Ascenso|El empleado Miguel ha sido reasignado dentro del área de Contabilidad al puesto de Jefe de contadores.|7/10/2024
+6|1002|Ascenso|El empleado Luis ha sido reasignado dentro del área de Ventas al puesto de Jefe de ventas.|12/10/2024
+7|1027|Transferencia|El empleado Allan ha sido reasignado al área de Ventas con el puesto de Director.|13/10/2024
+8|1000|Ascenso|El empleado Carlos ha sido reasignado dentro del área de Producción al puesto de Gerente.|13/10/2024

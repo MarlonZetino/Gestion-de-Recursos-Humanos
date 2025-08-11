@@ -1,0 +1,16 @@
+1000|111222333|Carlos|Martínez|Calle 3|11223344|carlos.martinez@email.com|12345|98765|87654321|Soltero|10/10/1992|1/02/2021|Universitario|Ingeniero Industrial|Producción|Supervisor|38000.00|0|1/02/2021
+1001|222333444|María|López|Villas del Milagro|22334455|maria.lopez@email.com|54321|56789|12345678|Casado|15/08/1987|20/04/2018|Primario|Psicologia Industrial|Ventas|Asistente|2999.00|0|20/04/2018
+1002|333444555|Luis|Gómez|Calle 5|33445566|luis.gomez@email.com|12345|98765|87654321|Soltero|20/07/1990|10/05/2017|Diversificado|Técnico en Ventas|Ventas|Vendedor|25000.00|0|10/05/2017
+1003|444555666|Sofía|Ramírez|Mixco|44556677|sofia.ramirez@email.com|54321|56789|12345678|Casado|5/06/1993|30/09/2020|Universitario|Maestra|Recursos Humanos|Analista|32000.00|0|30/09/2020
+1004|555666777|David|Hernández|Calle 7|55667788|david.hernandez@email.com|12345|98765|87654321|Soltero|12/12/1988|15/11/2019|Básico|Operador de Producción|Producción|Operador|21000.00|0|15/11/2019
+1005|666777888|Laura|Morales|Calle 8|66778899|laura.morales@email.com|54321|56789|12345678|Casado|25/02/1985|8/08/2016|Primario|Secretaria|Contabilidad|Asistente|18000.00|0|8/08/2016
+1006|777888999|Miguel|Sánchez|Calle 9|77889900|miguel.sanchez@email.com|12345|98765|87654321|Soltero|30/03/1989|18/03/2021|Universitario|Economía|Contabilidad|Contador|35000.00|0|18/03/2021
+1007|888999111|Patricia|Vargas|Calle 10|88990011|patricia.vargas@email.com|54321|56789|12345678|Casado|12/04/1991|23/12/2020|Doctorado|Finanzas|Ventas|Directora|55000.00|0|23/12/2020
+1008|999111222|José|Torres|Calle 11|99001122|jose.torres@email.com|12345|98765|87654321|Soltero|10/11/1994|11/07/2021|Diversificado|Técnico en Administración|Recursos Humanos|Asistente|27000.00|0|11/07/2021
+1009|111222333|Andrea|Castillo|Calle 12|10111234|andrea.castillo@email.com|54321|56789|12345678|Casado|5/05/1992|9/09/2021|Magister|Administración de Empresas|Producción|Gerente|48000.00|0|9/09/2021
+1010|222333444|Ricardo|Mendoza|Calle 13|21222334|ricardo.mendoza@email.com|12345|98765|87654321|Soltero|14/09/1990|7/06/2020|Universitario|Ingeniería Mecánica|Producción|Jefe de Planta|40000.00|0|7/06/2020
+1011|333444555|Lucía|Ortega|Calle 14|32333445|lucia.ortega@email.com|54321|56789|12345678|Casado|17/08/1988|14/05/2019|Primario|Auxiliar Contable|Contabilidad|Auxiliar|23000.00|0|14/05/2019
+1012|444555666|Juan|Navarro|Calle 15|43444556|juan.navarro@email.com|12345|98765|87654321|Soltero|22/12/1990|16/04/2022|Diversificado|Marketing|Ventas|Ejecutivo de Ventas|31000.00|0|16/04/2022
+1013|555666777|Gabriela|Fernández|Calle 16|54555667|gabriela.fernandez@email.com|54321|56789|12345678|Casado|8/02/1995|5/03/2021|Universitario|Ingeniería Comercial|Ventas|Vendedora|27000.00|0|5/03/2021
+1014|666777888|Pedro|Ruiz|Calle 17|65666778|pedro.ruiz@email.com|12345|98765|87654321|Soltero|9/07/1993|29/08/2020|Básico|Operario|Producción|Operario|19000.00|0|29/08/2020
+1015|2323720200101|Diana Beatriz|Rodas Morales|San Miguel Petapa|42664629|dbrodasmo@gmail.com|2323720200101|77308417|37575625|Soltero|24/11/1993|2/10/2024|Universitario|Ingeniera Química|Producción|Coordinadora de ASC|10500.00|0|2/10/2024
